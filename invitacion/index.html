@@ -8,7 +8,7 @@
 <meta property="og:title" content="Mis 15 Años – María Victoria">
 <meta property="og:description" content="Sábado 16 de Enero de 2027 · ¡Te esperamos!">
 <meta property="og:url" content="https://vicky.opcionesdeinternet.com/invitacion/">
-<meta property="og:image" content="https://vicky.opcionesdeinternet.com/invitacion/preview.jpg">
+<meta property="og:image" content="https://vicky.opcionesdeinternet.com/invitacion/preview-v2.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -81,7 +81,7 @@ const GUESTS={
 const getG=()=>GUESTS[(location.hash||'').slice(1).toLowerCase()]||'';
 if(getG()){const g=getG(),p=g.indexOf(', ');ESCENAS.splice(1,0,p<0?[['t','Invitación exclusiva para:'],['n',g]]:[['t','Invitación exclusiva para:'],['n',g.slice(0,p)],['g',g.slice(p+2)]])}
 function escena(k){return ESCENAS[k]}
-const confirmarURL=()=>{const g=getG();return 'https://wa.me/5491153332260?text='+encodeURIComponent(g?'¡Hola! Confirmamos la asistencia de '+g+' a los 15 años de María Victoria.':'¡Hola! Confirmo mi asistencia a los 15 años de María Victoria.\nNombre y apellido: \nCantidad de personas: ')};
+const confirmarURL=()=>{const g=getG();return 'https://wa.me/5491153332260?text='+encodeURIComponent(g?'¡Hola! Confirmamos la asistencia de '+g+' a los 15 años de María Victoria.':'¡Hola! Confirmo mi asistencia a los 15 años de María Victoria.\nNombre y apellido: ')};
 const DUR=60000/ESCENAS.length;let i=0,play=true,tm,editing=false;
 const st=document.getElementById('stage'),dots=document.getElementById('dots');
 ESCENAS.forEach(()=>dots.appendChild(document.createElement('i')));
